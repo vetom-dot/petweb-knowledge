@@ -320,3 +320,53 @@
   - [リュブリャナ大学 研究プロジェクトページ(スロベニア語、調査概要)](https://www.adp.fdv.uni-lj.si/en/raziskave/raziskava-o-dozivljanju-skrbnistva-za-starejse-zivali-oz-zivali-ki-obolijo-za-kronicnimi-boleznimi-2025/)
   - [リュブリャナ大学リポジトリ(論文情報)](https://repozitorij.uni-lj.si/IzpisGradiva.php?id=177241)
 - 要検証:掲載誌名・DOI・査読状況は今回確認できなかった(ScienceDirect上の論文と推定されるが、本ノートでは誌名を断定しない)。回答者数(516名/566名)の不一致も含め、原文での確認が望ましい。日本語でこの研究を紹介した記事は今回確認できなかった(未確認)。
+
+---
+
+## 2026-11-15 追記:「健康」と思われているシニア猫でも健診で異常が高頻度に見つかるという新研究(JAVMA)、飼い主の老化への意識の遅れを示す大規模調査(Royal Canin)、Purinaとシニア犬専門獣医師団体の教育連携
+
+### 1. 飼い主が「健康」と見ている12歳以上の猫129頭を調べたところ、全頭に何らかの身体的異常が見つかったという前向き研究(JAVMA, 2026年7月)
+
+- 本ノート第5章(シニア健診)の論点を補強する新しい研究が確認できたので追記する。米ウィスコンシン大学マディソン校獣医学部のHerrera K、Nichelason A、Snyder Z、Hetzel S、McLellan GJ、Crawford LK、Cameron Sの各氏による論文「Clinically important abnormalities are common in senior cats perceived to be healthy by owners」が、**Journal of the American Veterinary Medical Association(JAVMA)誌にオンライン先行掲載(2026年7月29日、doi: 10.2460/javma.26.04.0326)**された。
+- 研究概要(検索結果・紹介記事の抄録レベルの情報に基づく):**飼い主が「健康」だと認識している12歳以上の猫129頭**(安定した慢性疾患がある猫も一部含む、との紹介がある)を対象にした前向き研究で、身体検査・各種検査を実施。
+  - **全頭(129頭)で身体検査上の異常が見つかった**という。中でも**歯科疾患は対象猫全頭に見られ**、評価対象となった猫のうち**約77.8%に骨関節疾患(orthopedic disease)の所見**があったと報告されている。
+  - **飼い主による「歩様・活動性の評価」は、実際の骨関節疾患の所見と一致しなかった**と報告されており、著者らは「飼い主の見た目の印象だけに頼ると、実際の疾患の負担を過小評価してしまう」と結論づけている、と紹介されている。
+  - 疾患の検出に有用だった項目として、**身体検査・尿比重(USG)・腎機能関連の値・甲状腺ホルモン(総T4)・血圧**が挙げられている。
+- 読み方の注意:**猫は本来、痛みや不調を隠す・分かりにくい形で表現する動物とされ**、本ノート既出の「シニア猫は見た目で判断しにくい」という一般論を、具体的な数値(全頭に異常、約8割に骨関節疾患)で裏付ける内容といえる。一方で、**対象が大学病院の症例という性質上、地域の一般的な猫集団より何らかの偏り(バイアス)がある可能性**も考慮が必要。本ノートはJAVMA原著論文そのもの・抄録原文への直接アクセスが今回できておらず、検索結果に表示された要約・二次紹介情報の整理にとどまる(要検証)。
+- 記事化する際の注意:「元気そうに見える」「食欲もある」といった飼い主の印象だけで「健康」と判断せず、**定期的な健診(本ノート第5章)を"症状が出る前"から受ける意味**を伝える記事の材料として使いやすい。ただし本研究は特定の疾患の診断・治療を推奨するものではなく、「健診で何が見つかるかは個体差が大きい」という前提を外さないこと。
+- 出典:
+  - [Clinically important abnormalities are common in senior cats perceived to be healthy by owners - JAVMA(doi: 10.2460/javma.26.04.0326、2026年7月29日オンライン先行掲載)](https://pubmed.ncbi.nlm.nih.gov/42526494/)
+  - [University of Wisconsin-Madison ophthalmology blog による紹介記事(2026年7月29日)](https://www.ophth.wisc.edu/blog/2026/07/29/clinically-important-abnormalities-are-common-in-senior-cats-perceived-to-be-healthy-by-owners/)
+- 要検証:論文原文(症例選定の詳細、統計手法、各検査項目の感度・特異度等)への直接アクセスは今回未達(ネットワーク制限)。検索結果上の抄録相当の情報に基づく整理であり、原文での数値確認が望ましい。号・巻の情報は執筆時点でオンライン先行公開のため未確定。
+
+### 2. 飼い主の老化への意識は「問題が起きてから」が多数——Royal Canin委託の大規模国際調査(19,012人、2026年3月実施・5月発表)
+
+- 本ノートが継続的に取り上げている「飼い主の介護負担・意識」というテーマに関連し、ペットフード大手Royal Caninが委託した大規模な飼い主意識調査が確認できたので追記する。調査会社Censuswideが**2026年3月に18か国・19,012名の犬猫の飼い主を対象に実施**し、**2026年5月(同社のVeterinary Symposium、フランス・モンペリエで開催、と紹介)に合わせて結果が発表**された。
+- 主な結果(業界メディアの紹介ベース、一次のプレスリリース本文への直接アクセスは今回できていない):
+  - **38%の飼い主が「愛犬・愛猫の老化について、特にできることはない」と考えている**と回答。
+  - **44%は、何らかの健康問題が実際に起きてから初めて老化を意識する**と回答。
+  - **25%は、糖尿病のような病気が老化に伴うリスクになりうることを知らなかった**と回答。
+  - 「老化について考えるのを避ける」と回答した割合について、**紹介記事によって46%・55%という異なる数字が示されており、本ノートでは一次資料未確認のため、どちらが正確かは断定しない(要検証)**。
+- 調査では、新型コロナウイルス流行下で迎えられた犬猫(いわゆる「パンデミックペット」)が中年期(midlife)に差し掛かっている時期であることを背景に、**「ヘルススパン(healthspan)」=老化に伴う慢性疾患や機能低下が始まるまでの「健康に過ごせる期間」**という概念を前面に出し、症状が出る前からの早期の会話・対策を飼い主に促す内容だったと紹介されている。Royal Caninは併せて、獣医療従事者向けに「老化について飼い主とより早く対話を始めるための手引き」のようなリソースも用意したという。
+- 読み方の注意:**本調査はペットフードメーカーが商業目的で委託した調査であり、学術的な査読を経た研究ではない**。回答者の偏り、設問の誘導性、企業側の意図(自社のシニア向け製品・獣医師向け啓発活動との関連)を踏まえて、数字は「傾向の目安」として参照すべき。本ノート既出(2026-09追記等)の国内アンケート調査と同様、企業調査である点を明記して紹介する。
+- 記事化する際の注意:**「うちの子はまだ元気」と思っている間に老化のサインを見逃しやすい、という本ノート・姉妹ノート(認知機能・慢性疾患)で繰り返し出てくる論点を、海外の大規模調査データで補強できる**。ただし「Royal Canin調べ」であることを必ず明記し、特定ブランドの宣伝にならないよう、一般的な「早期から気づく・話す」ことの大切さという論点の裏付け情報として使う。
+- 出典:
+  - [Millions of 'pandemic pets' are reaching midlife but owners could miss a crucial opportunity to improve their pet's healthspan - PR Newswire(2026年5月11日)](https://www.bolsamania.com/nota-de-prensa/mercados/millions-of-pandemic-pets-are-reaching-midlife-but-owners-could-miss-a-crucial-opportunity-to-improve-their-pets-healthspan--22457289.html)
+  - [Royal Canin symposium urges earlier pet healthy aging conversations - Petfood Industry](https://www.petfoodindustry.com/nutrition/research-notes/news/15823628/royal-canin-symposium-urges-earlier-pet-healthy-aging-conversations)
+  - [Study: pandemic pets hit midlife as owner awareness lags - Petfood Industry](https://www.petfoodindustry.com/pet-food-market/market-trends-and-reports/news/15825051/study-pandemic-pets-hit-midlife-as-owner-awareness-lags)
+  - [Plea for vets to discuss ageing issue sooner as 'pandemic pets' hit midlife - Vet Times(2026年5月12日)](https://www.vettimes.com/news/vet-nursing/international/plea-for-vets-to-discuss-ageing-issue-sooner-as-pandemic-pets-hit-midlife)
+- 要検証:Royal Canin公式のプレスリリース本文・調査設問の原文への直接アクセスは今回未達(ネットワーク制限)。「老化を避けて考える」割合(46%/55%)の不一致、調査対象18か国の具体的な内訳は未確認。
+
+### 3. Purinaとシニア犬専門の獣医師団体「Senior Dog Veterinary Society」が獣医療従事者向け教育連携を開始(業界動向、2026年7月31日発表)
+
+- 本ノートの「業界動向」欄に関連する新しい動きとして、ペットフード大手Purina(Nestlé Purina PetCare)が、シニア犬医療に特化した獣医師の専門団体「Senior Dog Veterinary Society(SDVS)」との連携を発表したことが確認できたので追記する。発表は**2026年7月31日付のPurina公式ニュースセンター記事**で確認できる。
+- 連携の内容(紹介記事ベース):Purinaが、**米国獣医師の継続教育(CE)認定機関であるRACE(Registry of Approved Continuing Education)の認定を受けたシニア犬の栄養に関するウェビナー教育プログラム**を提供し、SDVS会員を含む獣医療従事者が受講できるようにする、という連携。各ウェビナーは1時間分のCE単位として認定されるという。
+- **第1回のウェビナー**は、**2026年8月6日に「Feeding the Healthy Senior Dog: Nutrition Strategies for Proactive Aging」というテーマで、Purina所属の獣医栄養学専門医(DACVIM, Nutrition)であるMartha Cline氏が講師**を務めたと紹介されている。
+- 背景として、**「米国の犬を飼う家庭の半数以上が、すでにシニア犬と暮らしている」**という紹介があり、シニア犬の栄養管理についてもっと早い段階から獣医師が飼い主と話し始める必要性が、連携の狙いとして説明されている。
+- 読み方の注意:**ペットフードメーカーと専門職能団体の商業的な教育連携であり、学術研究そのものではない**。ウェビナーの内容はPurina社が監修する形になるため、Purina製品に偏った内容になりうる可能性は念頭に置くべき(本ノートではその点を明記して中立的に紹介する)。
+- 記事化する際の注意:本ノート(栄養ノート)既出の「シニア用フードの栄養基準が制度上ない」という論点と合わせて、「業界側でもシニア犬の栄養教育を強化する動きが出てきている」という文脈情報として使える。特定ブランドの推奨にはせず、「シニア犬の栄養はまだ発展中の分野であり、かかりつけ医とよく相談することが大切」という着地にする。
+- 出典:
+  - [Purina and Senior Dog Veterinary Society Collaborate to Advance Nutrition Care for Aging Dogs - Purina News Center(2026年7月31日)](https://newscenter.purina.com/2026-07-31-Purina-and-Senior-Dog-Veterinary-Society-Collaborate-to-Advance-Nutrition-Care-for-Aging-Dogs)
+  - [Purina, Senior Dog Veterinary Society partner on nutrition - Petfood Industry](https://www.petfoodindustry.com/news-newsletters/pet-food-news/news/15831349/purina-senior-dog-veterinary-society-partner-on-nutrition)
+  - [Purina and Senior Dog Veterinary Society Collaborate to Advance Nutrition Care for Aging Dogs - myvetcandy(2026年8月1日)](https://www.myvetcandy.com/news/2026/8/1/purina-and-senior-dog-veterinary-society-collaborate-to-advance-nutrition-care-for-aging-dogs)
+- 要検証:Purina公式ニュースセンター記事原文への直接アクセスは今回未達(ネットワーク制限)。「米国の犬を飼う家庭の半数以上がシニア犬と暮らしている」という数値の出典・定義(シニアの年齢区分)は二次情報止まりで未確認。ウェビナーの今後の開催予定・本数も今回未確認。
