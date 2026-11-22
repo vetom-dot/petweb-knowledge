@@ -333,3 +333,38 @@
   - [FDA warns against two lots of Darwin's Natural chicken cat food - Food Poisoning Bulletin(2026年10月27日)](https://foodpoisoningbulletin.com/2026/fda-warns-against-two-lots-of-darwins-natural-chicken-cat-food/)
 - 要検証:今回はネットワーク制限によりFDA公式サイト(fda.gov)への直接アクセス(WebFetch)ができず、上記の報道記事(いずれも二次情報だが、FDA公式発表を引用する専門メディア)の内容にとどまる。FDA公式ページでの一次情報確認が望ましい。本件についての日本国内での関連製品流通・農林水産省等での対応は今回未確認。
 - →記事ネタ:本ノート既出の「生食・サプリ、リコール情報はどこで確認する?」という記事ネタ(2026-09-27追記)に、「リコールだけでなく、メーカーが回収に応じない場合にFDAが出す『助言(advisory)』という情報の形式もある」という実務的な補足を追加できる。
+
+---
+
+## 2026-11-22 追記:米国生食リコール、2事例で「深刻化」が確認——Raaw Energy社は180ロット超に拡大・Darwin's社は米司法省(DOJ)が操業停止を求めて提訴
+
+本ノートが継続的に追ってきた米国の生食リコール(2026-08-30・2026-09-27・2026-11-01追記)について、2つの事例でその後「事態がさらに深刻化した」ことが確認できたので追記する。いずれも米国の事例で、日本国内への直接の影響は今回確認できていない。
+
+### 1. Raaw Energy社(コネチカット州の生食メーカー)、当初8ロットのリコール勧告から最終的に180ロット超に拡大
+
+- 本ノート既出の生食リコール事例とは別の、新しい事例として**Raaw Energy社**の冷凍生食(犬用)が確認できた。経緯は、**コネチカット州農務局が、ある飼い主からの犬の発症報告を受けて検体を検査**したところ、未開封のサンプル8ロットすべてから**リステリア菌(Listeria monocytogenes)が検出**され、一部ではサルモネラ菌・カンピロバクター(Campylobacter jejuni)も検出されたという。FDAは当初、同社に対しこの8ロットの回収を勧告したが、**同社が十分な回収を行わなかった**として、2026年1月頃、FDAが消費者に直接「食べさせないで」と呼びかけるアドバイザリー(本ノート既出の形式と同様)を発表した、と複数の報道で紹介されている。
+- その後、**2026年5月22日頃、同社がさらに拡大したリコールを発表**し、**対象ロットは最終的に180以上**に拡大した。対象は**2025年7月17日〜12月23日に製造された冷凍生食全製品、および2026年3月31日製造の「Beef and Turkey Medley」1ロット**で、コネチカット・デラウェア・メリーランド・マサチューセッツ・ニューハンプシャー・ニュージャージー・ニューヨーク・ペンシルベニア・バージニアの9州で、同社ウェブサイト経由または直接の受け取り窓口で販売されていたという。同社は拡大リコールと同時に**生食の製造を全面的に一時停止した**と報じられている。
+- **2026年8月21日付のFDA警告書(warning letter)**では、工場内の衛生状態についての具体的な指摘が紹介されている。報道によれば、**天井の空調からの結露(コンデンセート)が生の鶏肉などの原材料の上に直接滴下していた**ほか、**その結露がサビのついたラックにも滴下し、そこから生の鶏肉に垂れていた**という状況が確認されたとされる。警告書の時点で、**5製品からリステリア菌、1製品からサルモネラ(Salmonella Kentucky)が検出**された、との紹介がある。
+- 記事化する際の注意:この事例は「苦情をきっかけに検査が始まり、調査が進むにつれて汚染の範囲がどんどん広がっていった」という点で、本ノート既出の事例よりも深刻度・広がりが大きい。人における発症報告は今回の調査では確認できていないが、**動物(犬)の発症報告は複数件、FDAに寄せられている**とされる(具体的な件数は未確認)。「生食は危険」と断定する書き方は避けつつ、「リコールが後から拡大するケースがある」という読み方のリテラシーを伝える材料として使える。
+- 出典:
+  - [FDA Advisory: Do Not Feed Eight Lots of Raaw Energy Dog Food Due to Contamination with Harmful Bacteria - FDA(公式発表)](https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-advisory-do-not-feed-eight-lots-raaw-energy-dog-food-due-contamination-harmful-bacteria)
+  - [Raaw Energy Expands Recall of Dog Food Because of Listeria Monocytogenes Health Risk - FDA(公式発表)](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raaw-energy-expands-recall-dog-food-because-listeria-monocytogenes-health-risk)
+  - [Raaw Energy, LLC - 723820 - 08/21/2026 - Warning Letter - FDA(公式発表)](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/raaw-energy-llc-723820-08212026)
+  - [Raw dog food recall grows to more than 180 lots amid contamination concerns, reported illnesses - dvm360](https://www.dvm360.com/view/raw-dog-food-recall-grows-to-more-than-180-lots-amid-contamination-concerns-reported-illnesses)
+  - [Raw Pet Food Recall for Listeria - At Long Last - Worms & Germs Blog(2026年5月)](https://www.wormsandgermsblog.com/2026/05/articles/animals/dogs/raw-pet-food-recall-for-listeria-after-months-of-ignoring-an-fda-recall-request-and-more-sick-dogs/)
+- 要検証:当初のFDAアドバイザリー発表日の正確な日付、動物の発症報告の具体的な件数、拡大リコール発表日(5月22日説と5月25日説が併存)はいずれも二次情報止まりで、FDA公式ページでの最終確認が望ましい。
+
+### 2. Darwin's Natural Pet Products社(本ノート2026-11-01追記で既出)、米司法省(DOJ)が操業停止を求めて提訴
+
+- 本ノート2026-11-01追記で紹介した「Darwin's社の猫用生食からサルモネラ検出、FDAが『回収が不十分』と助言」という事例について、その後**米国司法省(DOJ)が、同社(運営会社Arrow Reliance Inc.、創業者Gary Tashjian氏)を相手に、ワシントン州西部地区連邦地裁へ提訴した**ことが確認できたので追記する。
+- **提訴日は2026年8月7日**とされる。DOJの主張(訴状ベースの紹介記事より)は、同社の工場が食品安全強化法(FSMA)に基づく予防的管理の要件を満たしておらず製品が「不良(adulterated)」な状態にあったこと、またTashjian氏が工場をFDAに登録していなかったこと、など。**DOJが求めているのは「恒久的差止命令(permanent injunction)」で、衛生状態の改善と食品安全規則の遵守が確認されるまで、製造・流通を停止させることを目的**としている、と紹介されている。
+- 報道では、**同社の過去の検体検査でサルモネラ・リステリア・大腸菌(E. coli)が繰り返し検出されてきた経緯**や、同社の生食が関連したとされる子どもの発症事例(詳細は未確認)も背景として紹介されている。同社創業者は「FDAの主張には強く異議があり、安全で質の高い生食を作り続ける権利を全力で守る」との声明を出している、との紹介がある。
+- **2026年11月時点で、この訴訟の判決・差止命令の成立は確認できておらず、審理は継続中とみられる(未確認)**。本ノート既出(2026-11-01追記)の「同社がFDAのゼロトレランス方針自体に異議を唱えている」という対立構図が、規制当局との交渉から司法手続きに発展した段階、と位置づけられる。
+- 記事化する際の注意:**まだ訴訟中であり、最終的な結論は出ていない**。「あるメーカーが起訴された」という事実のみを中立的に紹介し、生食全般への断定は避ける。本ノート既出の「生食を扱う際の衛生管理・かかりつけ医への相談」という基本的な注意点は変わらず当てはまる。
+- 出典:
+  - [Arrow Reliance Inc / Darwin's Natural Pet Products Complaint - 米司法省(公式訴状PDF)](https://www.justice.gov/opa/media/1457006/dl)
+  - [DOJ lawsuit seeks to halt Darwin's raw pet food production, after decade of recalls - Pet Food Industry](https://www.petfoodindustry.com/pet-food-lawsuits-litigation/news/15832389/doj-lawsuit-seeks-to-halt-darwins-raw-pet-food-production-after-decade-of-recalls)
+  - [DOJ sues Washington pet food manufacturer over safety violations - dvm360](https://www.dvm360.com/view/doj-sues-washington-pet-food-manufacturer-over-safety-violations)
+  - [Complaint seeks to shut down Darwin's Natural Pet products manufacturer - Food Safety News(2026年8月)](https://www.foodsafetynews.com/2026/08/complaint-seeks-to-shut-down-darwins-natural-pet-products-manufacturer/)
+- 要検証:訴訟の現在の進捗(審理日程、同意判決(コンセントディクリー)に至る可能性等)、過去の発症事例(子どもの発症)の詳細はいずれも今回確認できておらず、今後の続報の追跡が必要。
+- →記事ネタ:本ノート既出の「生食・サプリ、リコール情報はどこで確認する?」というテーマの延長として、「メーカーが回収に応じない場合、行政指導の次の段階として司法手続き(提訴)に進むこともある」という、米国の食品安全の仕組みを紹介する記事に使える。断定的に「このメーカーは危険」とせず、制度の仕組みを伝えるトーンを維持する。

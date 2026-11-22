@@ -444,3 +444,21 @@
   - [A new study out of JAVMA just gave you the data to justify prescribing renal diets in Stage 1 CKD cats - myvetcandy](https://www.myvetcandy.com/news/2026/3/15/a-new-study-out-of-javma-just-gave-you-the-data-to-justify-prescribing-renal-diets-in-stage-1-ckd-cats)
 - 要検証:JAVMA原著論文(正式な論文タイトル・著者名・DOI・統計的詳細・利益相反の開示内容)への直接アクセスは今回未達。すべて業界メディア(Veterinary Practice News、myvetcandy)の紹介記事をベースにした整理であり、原文での数値確認が望ましい。
 - →記事ネタ:「シニア猫の健診、"まだ症状がないうち"のCKD早期発見にこんな意味があるかもしれない」という、本ノート既出のIRISステージング・家庭での気づきのサインの章と組み合わせられる定点観測記事。断定的な療法食の推奨にならないよう、「早期発見→かかりつけ医との相談」という流れを必ず添える。
+
+---
+
+## 2026-11-22 追記:犬のリンパ腫、初めての「飲む・自宅投与」治療薬「Laverdia(ベルディネキソル)」が条件付き承認から本承認へ
+
+- 本ノート既出(2026-07-11追記)の「AAHA 2026腫瘍学ガイドライン」で触れた「飼い主が化学療法を中断する主な理由は食欲不振」「支持療法・通いやすさが治療継続のカギ」という文脈に関連する動きとして、**犬のリンパ腫(高齢犬に多いがんの一つ)に対する初めての経口・自宅投与タイプの治療薬「Laverdia(ラバーディア、一般名verdinexor/ベルディネキソル)」が、米国FDAから本承認(full approval)を取得した**ことが確認できたので追記する。開発元はAnivive Lifesciences社。
+- **承認の経緯**:この薬剤は**2021年1月に条件付き承認(conditional approval)を取得して以降、4回の年次更新を重ねてきた**。開発元が有効性を示す追加データを提出したことを受け、**FDAが本承認に切り替えた**という。報道の日付には幅があり、一部メディアは2026年1月16日、別のメディアは2026年6月頃の発表として紹介しており、**正確な承認発表日は今回の調査では確定できていない(要検証)**。現在はDechra社経由で米国内の動物病院に流通している、と紹介されている。
+- **薬の位置づけ(紹介記事ベース)**:**週2回、72時間以上空けて自宅で飲ませる経口剤**で、これまで主に通院・点滴が必要だった化学療法と異なり、**自宅投与が可能な点が特徴**として紹介されている。作用機序は、がん細胞の核から特定のタンパク質が外に出るのを防ぐ、という説明がされている。取り扱い時は使い捨ての化学療法対応手袋の使用が推奨されるなど、抗がん剤としての注意点はある。
+- **有効性データ(紹介記事ベース、要検証)**:B細胞性・T細胞性リンパ腫の犬160頭を対象とした試験で、主要評価項目である「進行までの期間(time to progression)」が、Laverdia投与群で中央値37日、対照群で23日だったと報告されている。全体の奏効率(腫瘍縮小の割合)などの数値は今回の調査では確認できなかった。
+- **位置づけの整理**:本ノート既出のAAHA腫瘍学ガイドラインが重視する「支持療法・通いやすさ・飼い主の負担軽減」という方向性と合致する薬剤といえる。ただし**既存の標準的な化学療法(CHOPプロトコル等)に取って代わるものではなく、進行を抑える薬の一つという位置づけ**で理解するのが無難。開発元は日本を含む複数国での承認取得を目指しているとの紹介があるが、**日本国内での動物用医薬品としての承認状況は今回確認できておらず、未確認**。
+- 記事化する際の注意:**がんの進行を"遅らせる"薬であり、"治す"薬ではない**という前提を明記する。自宅で抗がん剤を扱うことになる以上、取り扱い上の安全対策(手袋・排泄物の処理など)についても触れておくと実務的に親切。
+- 出典:
+  - [FDA Grants Full Approval to Verdinexor Tablets for Canine Lymphoma - dvm360](https://www.dvm360.com/view/fda-grants-full-approval-to-laverdia-for-canine-lymphoma)
+  - [Anivive Lifesciences Announces FDA Approval of Laverdia, the First Oral Treatment of Its Kind for Canine Lymphoma - PR Newswire](https://www.prnewswire.com/news-releases/anivive-lifesciences-announces-fda-approval-of-laverdia-the-first-oral-treatment-of-its-kind-for-canine-lymphoma-302811840.html)
+  - [FDA Grants Full Approval to Laverdia — The First At-Home Oral Treatment for Canine Lymphoma - myvetcandy(2026年6月29日)](https://www.myvetcandy.com/news/2026/6/29/fda-grants-full-approval-to-laverdia-the-first-oral-at-home-treatment-for-canine-lymphoma)
+  - [Laverdia-CA1 for Dogs: The First FDA-Approved Oral Lymphoma Treatment - Imprimedicine](https://www.imprimedicine.com/veterinary/blog/laverdia-for-dogs)
+- 要検証:本承認の正確な発表日(2026年1月16日説と6月頃説が併存)、160頭試験の詳細(奏効率・副作用プロファイルの全体像)、日本国内での承認状況はいずれも今回確認できておらず、FDA公式のCVM Updates・Freedom of Information Summary原文での確認が望ましい。
+- →記事ネタ:「犬のリンパ腫、通院せず自宅で飲ませる治療薬が登場」という紹介記事。本ノート既出のAAHA腫瘍学ガイドラインの「支持療法重視」という流れと組み合わせ、「がんとの付き合い方の選択肢が広がっている」という文脈で伝えられる。「治す薬ではなく進行を抑える薬」という line は必須。
