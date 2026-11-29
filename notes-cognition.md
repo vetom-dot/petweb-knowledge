@@ -455,3 +455,32 @@
   - [What our feline companions can teach us about growing older - Auburn University College of Veterinary Medicine](https://www.vetmed.auburn.edu/blog/cvm-news/what-our-feline-companions-can-teach-us-about-growing-older/)
   - [Domestic Cats Age Like Humans, New Study Shows - Sci.News](https://www.sci.news/biology/domestic-cat-aging-14866.html)
 - 要検証:データ件数(3,754件)や年齢換算の具体的な数字は報道間で表記に幅があり、論文本文での確認が望ましい。日本語でこの研究を紹介した記事は今回確認できなかった(未確認)。
+
+---
+
+## 2026-11-29 追記:臨床的に健康なシニア猫の炎症・代謝バイオマーカーと認知機能の関連、犬の認知機能低下に対する遺伝子治療の研究が始動(いずれも早期段階)
+
+### 1. 「健康」とされるシニア猫90頭で、炎症・代謝バイオマーカーと認知機能の関連を調べた横断研究(Frontiers in Aging Neuroscience, 2025年11月5日)
+
+- Memoli・Albertini・Pirrone・Siracusa(責任著者Carlo Siracusa)らによる論文「Variations in body condition score, inflammatory and metabolic biomarkers predict cognitive changes in clinically healthy senior cats」が、**Frontiers in Aging Neuroscience誌(Vol.17)に2025年11月5日付で掲載**された(doi: 10.3389/fnagi.2025.1703764、PubMed ID: 41268300)。
+- **2施設で募集した、臨床的に健康と判断された飼い猫90頭(7〜16歳)**を対象にした横断研究。認知機能は猫用の認知機能不全評価スケール(Feline Cognitive Dysfunction Rating Scale)で、末梢性の炎症の指標として血清中の炎症性サイトカイン**IL-1β(インターロイキン1β)**と抗炎症性サイトカイン**IL-10**をELISAで測定し、ボディコンディションスコア(BCS)・血液生化学値(ALT・クレアチニン等)との関連を分析している。
+- 主な報告:**BCSの上昇、ALT・クレアチニン・白血球数・グロブリンの上昇、アルブミン・好中球の低下が、認知機能スコアの変化と関連**していた。また**BCSの上昇は社会的交流の変化や排泄の失敗(粗相)とも関連**していたという。不安の指標については、**BCS・クレアチニン・IL-10の上昇と、IL-1βの低下**が関連していたと報告されている——この**IL-1β(炎症性サイトカイン)が「不安が強いほど低い」という方向**は、通常想定される「炎症が強いほど症状が悪化する」という仮説とは逆方向であり、**単純な解釈はできない点に注意が必要**(本ノート既出のアストロサイト活性化マーカーやグリア細胞病理の知見とは異なる指標・異なる文脈の結果であり、直接比較はできない)。
+- 著者らは、これらの結果を**「inflammaging(炎症性老化)」**(加齢に伴い全身の慢性的な低レベル炎症が進む現象)の概念と整合するものと位置づけ、**通常の血液検査・BCS評価といった日常的な指標が、シニア猫の認知機能の変化を追跡する手がかりになりうる**と結論づけている。
+- **注意**:あくまで横断研究であり因果関係は不明。対象は「臨床的に健康」とされた猫だが、炎症マーカーや腎機能関連の値に加齢性の変化が既に含まれている可能性もある。IL-1βと不安の関連が逆方向だった点も含め、**研究結果の一部は仮説と一致しない複雑な結果**であり、「炎症マーカーを測れば認知症が分かる」という単純化は避けるべき(要検証:本文の統計モデル全体・交絡因子の調整方法は今回未精査)。
+- →記事ネタ:単独記事にはせず、「血液検査の数値(ALT・クレアチニン等)が将来、脳の老化のヒントにもなるかもしれない」という将来展望の一段落として、他のCCD/FCD記事に添える使い方が適切。本ノート既出のシニア健診(notes-homecare.md第5章)とも接続できるが、「健診で引っかからなければ安心」という誤解は避けること。
+- 出典:
+  - [Variations in body condition score, inflammatory and metabolic biomarkers predict cognitive changes in clinically healthy senior cats - Frontiers in Aging Neuroscience, 2025](https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2025.1703764/full)
+  - [同上(PubMed)](https://pubmed.ncbi.nlm.nih.gov/41268300/)
+  - [同上(PMC全文)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12627069/)
+
+### 2. 犬の認知機能低下に対する遺伝子治療の開発(米サウスフロリダ大学、資金調達・研究の早期段階)
+
+- 米サウスフロリダ大学(USF Health)の研究者Aurelie Joly-Amado氏(同僚のKevin Nash氏と共同でBlue Zone Therapeuticsという企業を共同設立)が、犬の認知機能低下に対する**遺伝子治療**の開発を進めていることが、2026年にUSF公式サイト・報道で紹介された。
+- アプローチ:病原性を取り除いた改変ウイルスベクターを用いて、脳細胞に**抗炎症・保護・再生効果を持つとされる分子**を作らせる仕組みで、獣医師による注射で投与することを想定している。既存の対症療法(症状を和らげる治療)とは異なり、**病態そのものに働きかけることを目指す**、との位置づけが紹介されている。
+- 現状:研究は**全米科学財団(NSF)やFlorida High Tech CorridorのEarly-Stage Innovation Fundから一部資金提供を受けている段階**で、研究チームは今後、米国立衛生研究所(NIH)や民間財団からの追加資金を探している、とされる。将来的には猫への応用や、人のアルツハイマー病治療への展開も目指すという長期的な展望が語られているが、**動物での有効性・安全性データは今回確認できず、前臨床〜資金調達段階の研究であり、動物病院で使える治療法ではまったくない**。
+- 記事化する際の注意:**「薬ができた」「治療法が見つかった」という誤解を招く書き方は厳禁**。あくまで「こうした研究に取り組んでいる研究者がいる」という紹介にとどめ、実用化の時期や可能性について断定しないこと。一次情報(USF公式サイト・報道記事)は今回、本セッションのネットワーク制限により本文を直接確認できておらず、検索結果の要約情報に基づく整理である点も明記する(要検証)。
+- →記事ネタ:単独記事にはせず、本ノート既出の血液バイオマーカー研究・ドネペジル持続性注射剤研究などと並べて、「犬の認知症治療は薬による症状緩和だけでなく、病気の仕組みそのものに働きかける研究も始まっている」という将来展望パートの一例として使える。
+- 出典:
+  - [A new hope for dogs with dementia: USF Health researchers explore gene therapy - USF Health(2026年)](https://www.usf.edu/health/news/2026/a-new-hope-for-dogs-with-dementia-usf-health-researchers-explore-gene-therapy.aspx)
+  - [Dog cognitive decline treatment: USF Health develops new gene therapy - Fox13News](https://www.fox13news.com/news/dog-cognitive-decline-treatment-usf-health-develops-new-gene-therapy)
+- 要検証:上記2記事とも本セッションのネットワーク制限で本文への直接アクセス(WebFetch)ができず、検索結果のスニペット経由の情報にとどまる。研究の具体的な前臨床データ(動物実験の有無・結果)、開発スケジュールは未確認。
