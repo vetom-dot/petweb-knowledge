@@ -368,3 +368,20 @@
   - [Complaint seeks to shut down Darwin's Natural Pet products manufacturer - Food Safety News(2026年8月)](https://www.foodsafetynews.com/2026/08/complaint-seeks-to-shut-down-darwins-natural-pet-products-manufacturer/)
 - 要検証:訴訟の現在の進捗(審理日程、同意判決(コンセントディクリー)に至る可能性等)、過去の発症事例(子どもの発症)の詳細はいずれも今回確認できておらず、今後の続報の追跡が必要。
 - →記事ネタ:本ノート既出の「生食・サプリ、リコール情報はどこで確認する?」というテーマの延長として、「メーカーが回収に応じない場合、行政指導の次の段階として司法手続き(提訴)に進むこともある」という、米国の食品安全の仕組みを紹介する記事に使える。断定的に「このメーカーは危険」とせず、制度の仕組みを伝えるトーンを維持する。
+
+---
+
+## 2026-12-06 追記:米国でフリーズドライ猫用おやつ「OC Raw」がサルモネラ汚染の可能性で自主回収(2026年11月25日発表)
+
+### 1. OC Raw Freeze Dried Chicken Hearts(猫用おやつ)、ワシントン州農務省の検体検査でサルモネラ陽性
+
+- 本ノートが継続的に取り上げている生食・フリーズドライ系ペットフードの衛生管理というテーマについて、新たな自主回収事例が確認できたので追記する。カリフォルニア州コロナ市の**OCPP, LLC(ブランド名「OC Raw」)が、2026年11月25日付で、猫用おやつ「OC Raw Freeze Dried Chicken Hearts(フリーズドライ鶏ハツ)」144ポンド(約65kg)を自主回収した**と発表している。
+- **対象製品は1ロットのみ**:4オンス(約113g)入りの袋で、**UPCコード095225853340、ロット番号0697、賞味期限(use-by)2028年2月20日**。**カリフォルニア州・メリーランド州・ニューメキシコ州・ワシントン州の小売店で販売**されていたとされる。
+- 回収の経緯は、**ワシントン州農務省(Washington State Department of Agriculture)が採取した製品サンプルの検査でサルモネラ陽性の結果が出たこと**によるもの。会社側は、2026年11月25日時点で**この結果の確認作業が完了していないこと、汚染源は現時点では不明であること、そして人・ペットいずれも発症例は報告されていないこと**を説明しているという(紹介記事ベース)。
+- 本ノート既出(2026-11-01・2026-11-22追記)のDarwin's社の事例と同様、**生食・フリーズドライ系の動物性原料(未加熱・低加熱調理)は、加熱済みドライフード・缶詰と比べてサルモネラなどの病原菌汚染のリスク管理がより重要になる**という一般的な注意点が、改めて当てはまる事例といえる。
+- 記事化する際の注意:**特定ブランドへの断定的な非難ではなく、「フリーズドライ・生食系おやつは加熱処理されていないため、取り扱い時の手洗い・器具の洗浄・保管温度管理が特に重要」という一般的な衛生管理の呼びかけ**として扱う。ペット用おやつを介した人への感染(特に高齢者・子ども・免疫不全者は注意)にも触れておくと実務的に親切。
+- 出典:
+  - [OC Raw Pulls Pet Treats From Shelves Over Salmonella Risk - iHeartDogs.com(2026年11月25日発表ベース)](https://iheartdogs.com/?p=5409367)
+  - [OC Raw recalls freeze-dried chicken hearts from the market due to possible Salmonella contamination - Hepper](https://articles.hepper.com/cat-food-recalls/oc-raw-recalls-freeze-dried-chicken-hearts-from-the-market-due-to-possible-salmonella-contamination/)
+  - [OC Raw Freeze-Dried Chicken Hearts Recalled in Four States Over Salmonella Risk - Medical Daily](https://www.medicaldaily.com/oc-raw-chicken-hearts-recall-salmonella-four-states-481845)
+- 要検証:今回はネットワーク制限によりFDA公式の回収通知原文(fda.gov)への直接アクセスができず、業界メディア・ペット系ニュースサイトの紹介記事ベースの整理にとどまる。会社発表日(11月25日)とFDA掲載日(紹介記事により11月27日とされるものもある)の関係、サルモネラ検査結果の確認・汚染源の特定状況の続報は原文での確認が望ましい。
