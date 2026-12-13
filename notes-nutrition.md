@@ -385,3 +385,24 @@
   - [OC Raw recalls freeze-dried chicken hearts from the market due to possible Salmonella contamination - Hepper](https://articles.hepper.com/cat-food-recalls/oc-raw-recalls-freeze-dried-chicken-hearts-from-the-market-due-to-possible-salmonella-contamination/)
   - [OC Raw Freeze-Dried Chicken Hearts Recalled in Four States Over Salmonella Risk - Medical Daily](https://www.medicaldaily.com/oc-raw-chicken-hearts-recall-salmonella-four-states-481845)
 - 要検証:今回はネットワーク制限によりFDA公式の回収通知原文(fda.gov)への直接アクセスができず、業界メディア・ペット系ニュースサイトの紹介記事ベースの整理にとどまる。会社発表日(11月25日)とFDA掲載日(紹介記事により11月27日とされるものもある)の関係、サルモネラ検査結果の確認・汚染源の特定状況の続報は原文での確認が望ましい。
+
+---
+
+## 2026-12-13 追記:Hill's Pet Nutritionが「小型犬の世界(World of the Small Dog)」レポートを発表 — 小型犬特有の代謝・歯・関節・心臓・認知のニーズを整理
+
+- 米Hill's Pet Nutrition社が、**体重25ポンド(約11kg)未満の小型犬**に焦点を当てた報告書「**World of the Small Dog**」を発表したことが確認できたので記録する。同社の小型犬向け研究拠点「Small Paws Innovation Center」設立5周年にあわせて**2026年10月20日に内容が公開され、2026年11月5日にPR Newswire経由で正式なプレスリリースが配信された**、と複数の業界メディアが報じている。報告書の主旨は「小型犬は大型犬を単純に縮小した存在ではなく、独自の栄養・予防医療上のニーズを持つ」という点。
+- 紹介されている主な内容(業界メディアの紹介ベース):
+  - **代謝・エネルギー需要**:体重1kgあたりで比較すると、**小型犬は大型犬のおよそ2倍のカロリーを必要とする**とされ、代謝率の高さ・体表面積比による熱放散の大きさが理由として挙げられている。
+  - **歯科**:顎が小さいことに伴う歯の密集(crowding)により歯周病のリスクが高いとされ、**調査対象の獣医師の97%が「小型犬で最も重要なケアは歯科ケア」と回答した**という。
+  - **関節**:**小型犬は大型犬に比べ、膝蓋骨脱臼(いわゆる"パテラ")のリスクが12倍高い**との数値が紹介されている。
+  - **泌尿器**:米ミネソタ大学Urolith Center(尿石分析センター)の2019〜2024年・約38万8,000症例の分析では、**犬の尿路結石症例の71%が小型・ミニチュア犬種だった**とされる。
+  - **心臓・脳**:**僧帽弁粘液腫様変性(MMVD)が犬の心疾患の7割超を占める**とされ、小型犬種に多い疾患として位置づけられている。また、**寿命が長くなるほど認知機能不全(cognitive dysfunction)のリスクが高まる**という一般的な関係にも触れられている。
+- **読み方の注意**:**これはHill's社(療法食・ペットフードメーカー)自身が発表した報告書であり、特定ブランドの宣伝目的を含む可能性がある**点に留意が必要。歯科・関節・泌尿器・心臓・認知の各数値も、どの一次研究・データベースに基づくものか(Urolith Centerの分析以外は)業界メディアの紹介記事止まりで、原著論文・報告書原文は今回直接確認できていない(要検証)。獣医師アンケートの対象人数・実施方法も未確認。
+- 本ノートの文脈での意味合い:**トイプードル・チワワ・ミニチュアダックスフンドなど、日本の家庭で特に人気の高い犬種の多くが「小型犬」に該当する**ため、本ノート既出の「シニアフードに統一基準はない」という論点(冒頭章)に加え、「そもそも小型犬は年齢を問わず大型犬と必要な栄養・ケアが違う可能性がある」という切り口を補強できる。認知機能不全への言及は、姉妹ノート(notes-cognition.md)の内容とも接続できる。
+- 記事化する際の注意:**「小型犬は○倍リスクが高い」という数字だけを切り取って不安を煽らない**。企業発表であることを明記したうえで、「小型犬だからこそ、歯科ケア・体重管理・関節に気を配る習慣を飼い主に持ってもらう」という実務的なアドバイスにつなげるのが適切。特定のHill's製品の推奨にはしない。
+- 出典:
+  - [Hill's Pet Nutrition's 'World of the Small Dog' Report Reveals New, Emerging Scientific Standards For Small Dogs - PR Newswire/en.prnasia.com(2026年11月5日)](https://en.prnasia.com/releases/apac/hill-s-pet-nutrition-s-world-of-the-small-dog-report-reveals-new-emerging-scientific-standards-for-small-dogs-554894.shtml)
+  - [Hill's report details small dogs' distinct nutritional needs - Pet Food Industry](https://www.petfoodindustry.com/nutrition/research-notes/news/16424456/hills-report-details-small-dogs-distinct-nutritional-needs)
+  - [Hill's report highlights distinct nutritional and health needs of small dogs - Feed & Additive Magazine](https://www.feedandadditive.com/hills-report-highlights-distinct-nutritional-and-health-needs-of-small-dogs/)
+  - [Hill's Report Highlights Unique Clinical Needs of Small Dogs - Today's Veterinary Business](https://todaysveterinarybusiness.com/hills-report-highlights-unique-clinical-needs-of-small-dogs/)
+- 要検証:本セッションのネットワーク制限により上記いずれの記事本文・Hill's公式の報告書原文にも直接アクセス(WebFetch)できておらず、検索結果のスニペット経由の整理にとどまる。各数値の算出方法・調査時期・獣医師アンケートの詳細、報告書原文でのシニア犬・認知機能に関する記述の分量は未確認。日本語でこの報告書を紹介した記事は今回確認できなかった(未確認)。

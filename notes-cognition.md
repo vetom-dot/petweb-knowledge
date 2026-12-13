@@ -484,3 +484,32 @@
   - [A new hope for dogs with dementia: USF Health researchers explore gene therapy - USF Health(2026年)](https://www.usf.edu/health/news/2026/a-new-hope-for-dogs-with-dementia-usf-health-researchers-explore-gene-therapy.aspx)
   - [Dog cognitive decline treatment: USF Health develops new gene therapy - Fox13News](https://www.fox13news.com/news/dog-cognitive-decline-treatment-usf-health-develops-new-gene-therapy)
 - 要検証:上記2記事とも本セッションのネットワーク制限で本文への直接アクセス(WebFetch)ができず、検索結果のスニペット経由の情報にとどまる。研究の具体的な前臨床データ(動物実験の有無・結果)、開発スケジュールは未確認。
+
+---
+
+## 2026-12-13 追記:米アラスカ大学で犬の認知機能パイロット試験が開始(NNI-362/Cajuvenate、嗅覚テストで評価)、韓国で既に承認・流通している犬用CDS治療薬「Gedacure」の国際展開の動き
+
+### 1. 米アラスカ大学フェアバンクス校(UAF)、バイオ企業Neuronascent社と共同で、犬の認知機能低下に関する小規模パイロット試験を実施(2026年12月、現地報道)
+
+- 米アラスカ州の地元紙Anchorage Daily Newsが2026年12月5日付で報じたところによると、**UAF(University of Alaska Fairbanks)がバイオ企業Neuronascent社と共同で、シニア犬の認知機能低下に関する小規模なプラセボ対照パイロット試験**を行っているという。試験薬は、Neuronascent社が開発している低分子化合物**「NNI-362」(製品名Cajuvenate)**。
+- 試験デザイン(報道・関連資料ベース):**8〜16歳、体重18〜60ポンド(約8〜27kg)で、ワクチン接種が最新、かつ認知機能の変化が疑われる犬**を対象に募集し、投与群とプラセボ群に分けて経過を見るという。評価方法として、通常の獣医診察・血液検査に加え、**「匂いを嗅ぎ分けるゲーム」のような嗅覚識別テスト**を用いて認知機能の変化を追跡している点が特徴として紹介されている(UAFのプロジェクト担当者は「楽しい匂い当てゲーム」のようなものと表現しているという)。試験はアラスカ内陸部(Interior Alaska)の犬を対象に実施されており、Neuronascent社の助成により診察は無料で受けられるとされる。
+- NNI-362という化合物自体について:**アロステリックなp70S6キナーゼ刺激薬**とされ、老化・疾患モデルで認知機能と神経再生の低下を改善したとする基礎研究(2020年、PMC掲載論文)がある。ヒトでは**2025年8月、健康な高齢者を対象とした第1a相試験(用量漸増試験)の結果が公表**され、Neuronascent社のプレスリリースによれば「忍容性は良好で、血漿中のpTau181(アルツハイマー病に関連するとされるタンパク質)を投与前より減少させた」と発表されている。あわせて、**米FDAが「犬の認知機能障害(Canine Cognitive Disorder)」を適応とする2025年の申請について、スポンサー手数料(Animal Drug User Fee Act)の免除を認めた**とも発表されている。
+- **注意点**:これらはいずれも**企業(Neuronascent社)発表・企業寄りの情報源(プレスリリース、関連LinkedIn投稿)に基づく内容であり、犬のパイロット試験そのものの結果はまだ公表されていない**。ヒトでの忍容性データがあるとしても、「犬の認知機能低下の進行を遅らせる効果があるかどうかは、まだ全く分かっていない段階」であることを明記する必要がある。募集条件(体重・年齢等)の詳細は、企業関連のLinkedIn投稿など二次情報に基づくもので、現時点での募集状況が同じとは限らない(要検証)。
+- 記事化する際の注意:**「新しい認知症の薬ができた」という誤解を招く書き方は厳禁**。あくまで「米国の大学と企業が共同で、小規模な初期段階の試験を行っている」という紹介にとどめ、本ノート既出のUSF遺伝子治療研究・CSUのTRAC試験(トラゾドン・ラパマイシン・CBD)などと同様、**実用化にはまだ時間がかかる段階の研究の一つ**として位置づける。「匂いを嗅ぎ分けるテスト」という評価手法自体は、飼い主にも分かりやすい切り口として記事に使いやすい。
+- 出典:
+  - [Testing whether a dog's nose knows and what it means for aging canines - Anchorage Daily News(2026年12月5日)](https://www.adn.com/alaska-news/science/2026/12/05/testing-whether-a-dogs-nose-knows-and-what-it-means-for-aging-canines/)
+  - [Neuronascent Announces Progress for Lead Candidate NNI-362: Publication of Phase 1a Clinical Trial Results and FDA Grants Waiver of Fee for Canine Cognitive Disorder 2025 Submissions - GlobeNewswire(2025年8月13日)](https://www.globenewswire.com/news-release/2025/08/13/3132372/0/en/Neuronascent-Announces-Progress-for-Lead-Candidate-NNI-362-Publication-of-Phase-1a-Clinical-Trial-Results-and-FDA-Grants-Waiver-of-Fee-for-Canine-Cognitive-Disorder-2025-Submission.html)
+- 要検証:本セッションのネットワーク制限により、Anchorage Daily News本文・Neuronascent社公式サイトへの直接アクセス(WebFetch)ができておらず、検索結果のスニペット経由の情報にとどまる。パイロット試験の症例数・現在の募集状況・終了時期、NNI-362の日本国内での開発・承認状況(いずれも未確認)は要確認。
+
+### 2. 韓国で2021年から承認・流通している犬用の認知機能不全症候群(CDS)治療薬「Gedacure(クリスデサラジン)」、国際展開に向けた動き
+
+- 本ノートはこれまで海外の研究・開発段階の薬剤を多く紹介してきたが、**韓国では既に2021年2月に動物用医薬品として承認され、実際に処方されている犬用のCDS(認知機能不全症候群)治療薬が存在する**ことが確認できたので、比較対象として追記する。韓国のバイオ企業**GNT Pharma社**が開発した**「Gedacure(ゲダキュア)」(一般名:クリスデサラジン、crisdesalazine)**というチュアブル錠剤で、**韓国の動植物検疫庁(APQA)が2021年2月に新薬として承認、同年5月に発売**されたと紹介されている。
+- 普及状況(企業発表ベース、要検証):GNT Pharma社関係者の発信によれば、**韓国国内で2,300以上の動物病院(韓国の動物病院の半数以上とされる)で処方されている**という。また、**コンパニオンアニマルの認知機能不全に対するクリスデサラジンの用途特許が韓国・カナダで登録(Notice of Allowance)を受けた**と発表されており、今後の**国際的なライセンス展開・海外市場参入を見据えた動き**とみられる。2026年にはゲノム解析企業Celemics社と「コンパニオンアニマル認知症の精密医療プラットフォーム」構築で提携したという発表もある。
+- **読み方の注意**:**これらの情報は主にGNT Pharma社自身・関係者のプレスリリースやLinkedIn投稿に基づくものであり、査読論文や第三者機関による独立検証は今回確認できていない**。処方病院数・普及率の数字も企業発表ベースの未検証情報である。**米国・EU・日本など、本ノートで主に扱ってきた地域ではGedacureの承認情報は確認できず(未確認)**、現時点では「韓国国内で承認・流通している薬」という位置づけにとどめるべき。
+- 本ノートの文脈での意味合い:本ノートで紹介してきた国際的な診断ガイドライン(JAVMA CCDS Working Group)や、欧米の研究段階の薬剤(NNI-362、USF遺伝子治療など)と並べて、「国・地域によって、犬の認知症治療薬の承認状況には既に差がある」という現状を示す一事例として記録しておく価値がある。日本国内での犬用CDS治療薬の承認状況については、本ノートでは今回改めて確認できていない(セレギリン等、既存の選択肢との異同も含め要検証)。
+- 記事化する際の注意:**「韓国で承認されている薬だから効果が証明されている」と単純化しない**。あくまで「地域によって承認されている薬が異なる」という制度の違いの紹介にとどめ、個別の効果・安全性についての断定的な評価は避ける。国内未承認薬の個人輸入等を勧める書き方は厳禁。
+- 出典:
+  - [GNT Pharma's GedaCure® Approved for the Treatment of Dogs With Cognitive Dysfunction Syndrome - BioSpace](https://www.biospace.com/gnt-pharma-s-gedacure-approved-for-the-treatment-of-dogs-with-cognitive-dysfunction-syndrome)
+  - [Drugmakers rush to enter pet healthcare market - Korea Biomedical Review](https://www.koreabiomed.com/news/articleView.html?idxno=11262)
+  - [GNT Pharma's GedaCure Approved for the Treatment of Dogs With Cognitive Dysfunction Syndrome(企業発表) - GNT Pharma公式サイト](https://www.gnt-animal-health.com/en/board/news/board_view.php?page=1&num=74)
+- 要検証:本セッションのネットワーク制限によりGNT Pharma公式サイト・BioSpace記事本文への直接アクセスができておらず、検索結果のスニペット経由の整理にとどまる。承認の正確な日付・適応症の詳細(クリスデサラジンの作用機序)、韓国国内での市販後安全性データ、国際展開の具体的な進捗は今回未確認。
