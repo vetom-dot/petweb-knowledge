@@ -427,3 +427,21 @@
   - [Veterinary hospice offers cats and clients familiar comforts (Part 1): Familiarize clients with veterinary hospice - dvm360(2026年6月18日)](https://www.dvm360.com/view/veterinary-hospice-offers-cats-and-clients-familiar-comforts-part-1-familiarize-clients-with-veterinary-hospice)
   - [Feline veterinary hospice offers cats and clients familiar comforts (Part 2): Guiding clients in feline home hospice care and euthanasia planning - dvm360(2026年7月3日)](https://www.dvm360.com/view/feline-veterinary-hospice-offers-cats-and-clients-familiar-comforts-part-2-guiding-clients-in-feline-home-hospice-care-and-euthanasia-planning)
 - 要検証:今回はネットワーク制限によりdvm360記事本文への直接アクセス(WebFetch)ができず、検索結果に表示された記事内容の紹介(抜粋)に基づく整理にとどまる。記事内で紹介されている在宅ホスピスサービスの具体的な利用方法・日本国内での同様のサービスの有無は、今回確認できておらず未確認。
+
+---
+
+## 2026-12-20 追記:米国で在宅ホスピス・在宅安楽死サービスの開業・拡大が相次ぐ一方、「専門人材の不足」も指摘される — 業界動向の補足
+
+### 1. 米国の動物病院向け専門メディア・業界団体が伝える、在宅ホスピス・在宅安楽死サービスの拡大動向(2026年)
+
+- 本ノートが継続的に紹介してきた「獣医療における終末期ケアの専門分化」(ACVHPM専門医制度化の動き、IAAHPCガイドライン改訂等)と並行して、**米国では在宅ホスピス・在宅安楽死を専門に扱う獣医療サービスの開業・拡大が、2026年を通じて相次いで報じられている**ことが確認できたので、業界動向の補足として追記する。
+- AAHA Trends誌の記事(2026年5月15日)は、**獣医療ホスピス・終末期ケアを「現在の獣医療の中で最も急成長している分野の一つ」と位置づけつつ、依然として「訓練を受けた専門人材の不足が続く、対応が追いついていない分野」である**とも指摘している。「急成長しているが人材が追いついていない」という、サービスの量と質のギャップが論点として紹介されている。
+- 個別の動きとして、**在宅安楽死専門サービス「CodaPet」が、2026年2月(ジョージア州アセンズ)・5月(アリゾナ州チャンドラー)など、米国内の複数都市で順次サービスを開始したと発表**している。また、バージニア州ローノーク・バレー地域では、緩和ケア・ホスピス・在宅安楽死を提供する新しいモバイル診療(Clarity Vet Consulting)が2026年7月に開業したと報じられている。
+- 市場規模の参考情報として、調査会社Grand View Researchは、世界のペットホスピスサービス市場規模を**2025年時点で約6億9,990万米ドル、2026年には約8億米ドル規模に成長する**と推計している(**民間調査会社の推計値であり、算出方法の検証はできていない点に留意**)。
+- 位置づけ:本ノート既出(2026-07-26追記)の「終末期ケアが専門分化していく」という流れを、**個別の開業・拡大事例と市場規模の推計値という形で裏付ける情報**。日本国内で同様の「在宅ホスピス専門サービス」が広がっているかどうかは、今回の調査では確認できなかった(未確認)。
+- 記事化する際の注意:**米国の事例をそのまま「日本でも同じ流れが来る」と断定しない**。「通院が難しいシニアペットの看取りの選択肢として、海外では在宅ホスピス専門サービスが広がりつつある」という形で紹介しつつ、国内で在宅診療・往診に対応する動物病院の探し方(かかりつけ医への相談、地域の往診対応病院リストの確認等)という実務的な着地につなげるのが望ましい。
+- 出典:
+  - [Veterinary hospice and end-of-life care: A profession comes full circle - AAHA Trends(2026年5月15日)](https://www.aaha.org/trends-magazine/publications/veterinary-hospice-and-end-of-life-care-a-profession-comes-full-circle/)
+  - [New mobile veterinary practice offers pet palliative, hospice, and in-home euthanasia services - WDBJ7(2026年7月8日)](https://www.wdbj7.com/2026/07/08/new-mobile-veterinary-practice-offers-pet-palliative-hospice-in-home-euthanasia-services/)
+  - [Pet Hospice Services Market Report - Grand View Research](https://www.grandviewresearch.com/industry-analysis/pet-hospice-services-market-report)
+- 要検証:CodaPet・Clarity Vet Consulting等、個別企業の事例紹介であり業界全体を代表するものではない点に留意。市場規模推計の算出根拠、日本国内の同種サービスの有無・普及状況は今回確認できておらず、今後の継続的な調査が望ましい。

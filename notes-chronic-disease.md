@@ -479,3 +479,41 @@
 - 出典:
   - [New iCatCare guidelines update feline chronic kidney disease care - dvm360(2026年9月11日)](https://www.dvm360.com/view/new-icatcare-guidelines-update-feline-chronic-kidney-disease-care)
 - 要検証:今回もiCatCare公式・JFMS原文PDFへの直接アクセス(WebFetch)はできておらず、専門メディアの紹介記事ベースの整理にとどまる。「18μg/dL」基準の対象年齢の定義、提案段階か確定基準かの区別、高カルシウム血症20%という数値の調査対象・算出方法は、いずれも原文での確認が望ましい。
+
+---
+
+## 2026-12-20 追記:犬用抗NGF抗体の製造元自身による大規模安全性データ論文、猫用「Portela」が英国で正式発売、関節注射薬「アデクアン」のガラス繊維混入リコール
+
+### 1. Librela(ベジンベトマブ)、製造元Zoetis自身の「グローバル薬剤安全性監視(ファーマコビジランス)」データが論文化 — 1800万回分の投与で有害事象報告は「稀〜非常に稀」の水準と結論
+
+- 本ノートが継続的に紹介してきたLibrela(ベジンベトマブ)の筋骨格系有害事象問題(2026-08-30・09-27・11-01追記等)について、これまでとは異なる角度の情報として、**製造元Zoetis社自身の薬剤安全性監視(ファーマコビジランス)部門が、世界中から集めた有害事象報告データを論文としてまとめたもの**が2025年に発表されていることを確認したので追記する。
+- 論文名は「Global pharmacovigilance reporting of the first monoclonal antibody for canine osteoarthritis: a case study with bedinvetmab (Librela™)」。**Frontiers in Veterinary Science誌に2025年4月24日付で掲載**(巻12、論文番号1558222)。検索結果からは、著者の一部がZoetis Global Pharmacovigilance部門(米ニュージャージー州パーシッパニー)所属であることが確認できた(著者全員の氏名・所属の正確な列挙は今回未確認、要検証)。
+- 内容:**2021年2月〜2024年6月**の期間に世界で販売された**約1810万回分(18,102,535回分)の投与**に対し、**17,162件の有害事象報告**があったと報告されている。これは**投与1万回あたり約9.48件**という発生率にあたる。著者らは、**報告された有害事象の多くは「稀」または「非常に稀」の水準であると結論づけている**(具体的な有害事象の内訳・症状別ランキングは今回の検索では確認できておらず要検証)。
+- 読み方の注意:**この論文は製造元であるZoetis社自身の社員が著者に含まれており、利益相反(COI)がある情報源である点に注意が必要**。本ノートが既出で紹介してきた、英国VMDによる独自の安全性評価(2026年1〜5月の添付文書改訂、2026-11-01追記)や、有害事象の発生機序を説明しようとする第三者の仮説論文(「神経栄養因子の禁断症状」仮説、2026-09-27追記)とは、データの切り口も評価の立場も異なる。**「発生率は低いとする製造元データ」と「因果関係のエビデンスが積み重なっているとする規制当局・独立研究者の評価」の両方が存在している、という現状を公平に伝えるのが適切**。
+- 記事化する際の注意:**数値(9.48件/1万回)だけを切り取って「安全性が証明された」と断定しない**。本ノート既出の英国VMD・EMAの対応と併せて紹介し、「市販後も複数の立場からデータが集められ続けている薬」という形で中立的に扱う。
+- 出典:
+  - [Global pharmacovigilance reporting of the first monoclonal antibody for canine osteoarthritis: a case study with bedinvetmab (Librela™) - Frontiers in Veterinary Science, 2025年4月24日](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1558222/full)
+- 要検証:著者全員の氏名・所属、有害事象の具体的な内訳(症状別件数)、査読プロセスでの利益相反の開示内容は、今回アクセスできた検索結果の範囲では確認できておらず、原文(Frontiers/PMC)での直接確認が望ましい。
+
+### 2. 猫用変形性関節症治療薬「Portela(レルフォベトマブ)」、英国(グレートブリテン)で正式発売 — Solensia(月1回)と並ぶ「3か月に1回」の選択肢
+
+- 本ノート既出(2026-09-13追記)の「Portela、欧州・カナダで承認」に続き、**2026年12月2日、Zoetis社が英国(グレートブリテン)でPortela(レルフォベトマブ)injectionの商業発売を発表**したことが確認できたので追記する。英国の獣医医薬品局(VMD)による承認は2026年7月30日付とされている。
+- Portelaは、猫の変形性関節症(OA)による痛みに対し、**皮下注射1回で最大3か月間の鎮痛効果**をうたう抗NGF抗体製剤。英国では、月1回投与のSolensia(フルネベトマブ)と並ぶ、猫用OA鎮痛薬の2つ目の抗NGF抗体の選択肢という位置づけになる。
+- 添付文書上の注意点として、**NGFへの既知の過敏症がある猫、繁殖・妊娠・授乳中の猫、生後12か月未満の猫には使用しない**とされ、最も多く報告される副作用は注射部位の痛みとされている。
+- 位置づけ:本ノート既出(2026-11-01追記)の「猫用製剤(Solensia)にも関節の有害事象懸念が拡大している」という報告と合わせて読むと、**懸念が報告される一方で、同じ系統の薬の選択肢(Portela)が新しい市場で発売され続けている**という、相反する2つの動きが同時に進行している分野だと理解できる。記事では「新しい選択肢が増えていること」と「市販後の安全性データがまだ蓄積過程にあること」の両方を公平に伝えるのが望ましい。
+- 出典:
+  - [Zoetis Launches Portela® (relfovetmab injection) in Great Britain to Support Cats with Osteoarthritis Pain - Zoetis News(2026年12月2日)](https://news.zoetis.com/press-releases/press-release-details/2026/Zoetis-Launches-Portela-relfovetmab-injection-in-Great-Britain-to-Support-Cats-with-Osteoarthritis-Pain-2026-V2iIQRvT_1/default.aspx)
+  - [Long-acting OA pain injection for cats launches in Great Britain - dvm360](https://www.dvm360.com/view/portela-relfovetmab-long-acting-oa-pain-injection-cats-great-britain)
+- 要検証:英国発売時点での価格・流通体制、日本国内での承認・流通状況は今回確認できておらず未確認。
+
+### 3. 犬用の関節注射薬「アデクアン(Adequan Canine)」、ガラス繊維混入で全米規模の自主回収
+
+- 本ノートでこれまで紹介してきた抗NGF抗体やNSAIDとは別系統の、**古くから使われてきた関節注射薬「アデクアン(ポリ硫酸化グリコサミノグリカン、PSGAG製剤)」**について、2026年7月末に製造元American Regent社(Animal Health部門)が**ガラス繊維の混入を理由に自主回収を行った**ことが確認できたので、関節ケア分野の新しい情報として追記する。
+- 対象は**犬用「Adequan Canine」(100mg/mL、5mL複数回投与用バイアル)のロット番号3369(有効期限2026年10月31日)とロット25011(有効期限2027年12月31日)**。あわせて馬用の「Adequan i.m.」2ロットも対象になっている(馬用は本ノートの対象外だが、同一製品群として回収された)。
+- 理由:**社内で保管していたサンプルの検査で、目視できるガラス繊維状の異物が確認された**ため。ガラス繊維を含む異物が混入した製剤を注射すると、注射部位の刺激・腫れ・炎症・痛み、感染症や膿瘍につながる可能性があるとされている。2026年7月31日時点で、該当ロットに関連する有害事象の報告は製造元に寄せられていないという。
+- 記事化する際の注意:**アデクアンは変形性関節症の犬に長期的に使われることがある薬であり、該当ロットを使用している飼い主がいる場合は、まず手元の製剤のロット番号を確認し、かかりつけの動物病院に相談することを勧める**内容にとどめる。「関節の薬は危険」という過度な不安を煽らないよう、あくまで特定ロットの製造工程上の問題である旨を明記する。
+- 出典:
+  - [American Regent, Inc. (Animal Health) Issues Nationwide Recall of Two Lots of Adequan® Canine and Two Lots of Adequan® i.m. - FDA](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/american-regent-inc-animal-health-issues-nationwide-recall-two-lots-adequanr-canine-and-two-lots)
+  - [Adequan injections for dogs and horses recalled nationwide after glass fibers detected - dvm360](https://www.dvm360.com/view/adequan-injections-for-dogs-and-horses-recalled-nationwide-after-glass-fibers-detected)
+- 要検証:日本国内でのアデクアン(または類似のPSGAG製剤)の流通・該当ロットの有無は今回確認できておらず未確認。回収の最終的な完了状況(回収率等)も今回未確認。
+- →記事ネタ:「新薬の話題が多い変形性関節症治療だが、昔からある注射薬にも品質管理のニュースがあった」という切り口で、抗NGF抗体(Librela/Portela等)とアデクアンを並べ、「関節ケアの選択肢は複数あり、どれも市販後の品質・安全性情報を継続的にチェックする対象である」という落ち着いたリテラシー記事にできる。
