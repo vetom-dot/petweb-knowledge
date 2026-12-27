@@ -406,3 +406,41 @@
   - [Hill's report highlights distinct nutritional and health needs of small dogs - Feed & Additive Magazine](https://www.feedandadditive.com/hills-report-highlights-distinct-nutritional-and-health-needs-of-small-dogs/)
   - [Hill's Report Highlights Unique Clinical Needs of Small Dogs - Today's Veterinary Business](https://todaysveterinarybusiness.com/hills-report-highlights-unique-clinical-needs-of-small-dogs/)
 - 要検証:本セッションのネットワーク制限により上記いずれの記事本文・Hill's公式の報告書原文にも直接アクセス(WebFetch)できておらず、検索結果のスニペット経由の整理にとどまる。各数値の算出方法・調査時期・獣医師アンケートの詳細、報告書原文でのシニア犬・認知機能に関する記述の分量は未確認。日本語でこの報告書を紹介した記事は今回確認できなかった(未確認)。
+
+---
+
+## 2026-12-27 追記:市販の「シニア用」ドッグフードは「成犬用」と栄養成分面で一貫した違いを示さなかったという探索的研究(米コロラド州立大学)
+
+- 米コロラド州立大学の研究者ら(Kyle German, Cynthia Melgoza, Camille Torres-Hendersonの各氏)が、市販の成犬用・高齢犬(シニア)用ドッグフード計61製品(成犬用30、シニア用31、米国内の小売店2店で購入)の栄養成分を比較分析した論文を、査読誌Frontiers in Veterinary Scienceに発表した(オンライン公開2025年12月18日)。「シニア用フード」は成犬用と栄養的に区別された製品だと受け止められがちだが、本研究では**「シニア」と表示された製品が「成犬用」製品と比べて栄養成分面で一貫した違いを示さなかった**とされ、むしろシニア用製品間のばらつき(特に繊維・脂肪・エネルギー密度)の大きさが目立つという結果だったと報告されている。
+- あわせて、**61製品中11製品(18%)が、AAFCOの「成犬の維持」基準の最低要件を1つ以上満たしていなかった**という指摘もある。著者らは、AAFCO・NRC(米国研究評議会)のいずれも「シニア」というライフステージを正式に定義しておらず、専用の栄養基準が存在しないことが背景にあるとしている。
+- 読み方の注意:著者ら自身が「探索的研究であり、多重比較の調整や検出力計算を行っていない」と明記しており、結果は仮説を生成する段階の知見として位置づけるべきと考えられる(断定的な結論ではない)。米国市場の製品を対象とした調査であり、日本国内で販売されているシニア用フードにそのまま当てはまるかは**未確認**。本ノート既出(2026-10-11追記)の「科学的エビデンスの空白を指摘するレビュー論文」と合わせて読むと、「シニア」表示のフード選びについて、業界全体の基準整備が追いついていない状況を裏付ける具体的なデータと言える。
+- →記事ネタ:「『シニア用』と書かれているから安心、とは言い切れない」という切り口で、パッケージの表示だけで選ばず、原材料表示やカロリー、個体の体重・体型(BCS)を見て選ぶことの大切さを伝える記事にできる。AAFCO基準の説明と絡めると、フード選びのリテラシー記事になる。
+- 出典:
+  - [Exploratory analysis of nutrient composition of adult and senior dog diets - Frontiers in Veterinary Science(2025年12月18日)](https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2025.1717409/full)
+  - [同論文 PMC版](https://pmc.ncbi.nlm.nih.gov/articles/PMC12757753/)
+- 要検証:本セッションのネットワーク制限によりFrontiers本文・PMC本文に直接アクセスできず、検索結果のスニペット経由の整理にとどまる。61製品の具体的なブランド名・各成分の数値範囲、統計手法の詳細は未確認。
+
+## 2026-12-27 追記:猫が餌を食べ残すのは「満腹」だけが理由ではなく、「匂いへの慣れ(嗅覚馴化)」が関わるという岩手大学の研究
+
+- 岩手大学農学部の宮崎雅雄教授らの研究グループが、健康な雑種猫12頭(3〜15歳、未去勢・未避妊)を対象に、同じドライフードを10分の休止を挟みながら繰り返し与える実験を行った結果、**同じ匂いのフードを繰り返し与えると猫が食べる量が徐々に減っていく一方、匂いだけを新しいものに変えると(フード自体は変えなくても)食べる量が回復する**ことを確認したと発表した。論文は査読誌Physiology & Behaviorに掲載(DOI: 10.1016/j.physbeh.2026.115328、オンライン公開2026年4月)。
+- 研究チームは、この「嗅覚の馴化・脱馴化」という仕組みが、猫が少量ずつ何度も食事をとるという習性の説明になりうるとしており、加齢や病気で食が細くなった猫の栄養管理や、新しいフード開発に応用できる可能性があるとコメントしている。
+- 読み方の注意:対象は3〜15歳の「健康な」猫12頭という小規模な実験であり、シニア猫や病気で食欲が落ちた猫を直接対象にした研究ではない。サンプル数が少なく、未去勢・未避妊の猫に限られる点にも注意が必要で、去勢・避妊済みの猫やより高齢の猫での再現性は今回の研究では確認されていない。「匂いを変えれば食欲不振が解決する」と単純化するのは誤りで、基礎疾患が隠れている食欲不振は獣医師の診察が前提になると考えられる。
+- →記事ネタ:シニア期に食が細くなった猫向けに、「同じフードばかりでなく、ときどき匂い・種類を変えてみる」という飼い主がすぐ試せる工夫を、研究的な裏付けつきで紹介できる。ただし「まず基礎疾患がないか確認」という前置きを必ず添える。
+- 出典:
+  - [Olfactory habituation and dishabituation dynamically regulate feeding motivation in domestic cats - Physiology & Behavior(2026年4月)](https://doi.org/10.1016/j.physbeh.2026.115328)
+  - [岩手大学プレスリリースPDF](https://www.iwate-u.ac.jp/upload/8f89a278eb6347e3fe14743f091602f2.pdf)
+  - [EurekAlert! ニュースリリース](https://www.eurekalert.org/news-releases/1122930)
+  - [Japanese study reveals why cats don't finish their food - Pet Food Industry](https://www.petfoodindustry.com/nutrition/pet-food-palatability/blog/15836156/japanese-study-reveals-why-cats-dont-finish-their-food)
+- 要検証:本セッションのネットワーク制限によりDOI本文・岩手大学PDF本文への直接アクセスができておらず、検索結果のスニペット経由の整理にとどまる。宮崎教授の専門分野の呼称はメディアにより表記が割れており未確認。
+
+## 2026-12-27 追記:米国で冷凍生食の猫用フード「RAWR Chicken Eats」(骨付きチキン)がサルモネラの可能性で自主回収
+
+- 米カリフォルニア州の「Like A Lion LLC」(ブランド名RAWR)が、冷凍生食の猫用フード「RAWR Chicken Eats」(骨付き/bone-inタイプのみ、製造ロット26229、賞味期限2028年2月17日、2.5ポンド袋)について、流通業者で採取されたサンプルのFDA検査でサルモネラ陽性となったとして、**2026年12月22日に自主回収を発表**(FDAは12月23日に掲載)したことが確認できた。骨なし(boneless)タイプは同じロット番号でも対象外とされている。
+- 回収対象製品は米国17州とワシントンD.C.で販売されていたとされる。これまでのところ関連する健康被害の報告はないという。なお会社側はFDAの検査結果に異議を唱えており、自社検査では陰性だったと主張しているとの報道もある(要検証)。
+- 読み方の注意:本ノート既出(2026-12-06追記)の「OC Raw」のフリーズドライおやつの回収、以前のRaaw Energy社・Darwin's社の生食回収と合わせて、**生食(冷凍・フリーズドライ含む)はサルモネラなど食品安全上のリスク管理が継続的な課題になっている食品カテゴリー**であることを改めて示す事例と考えられる。同じ「RAWR Chicken Eats」ブランドは2026年9月にも別ロットでH5N1(高病原性鳥インフルエンザ)検出による回収歴があり、今回のサルモネラ回収とは別の問題として報じられている。
+- →記事ネタ:「生食を選ぶ場合は、ロット番号・賞味期限を確認する習慣」「体力が落ちているシニア猫・犬には、特に食中毒リスクに注意が必要」という切り口で、本ノート既出の一連の生食回収事例をまとめて紹介する注意喚起記事にできる。
+- 出典:
+  - [RAWR voluntarily recalls Chicken Eats cat food - FDA(回収告知一覧ページ、2026年12月)](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts)
+  - [Frozen raw cat food recalled in 17 states and DC over salmonella risk - Fox Business](https://www.foxbusiness.com/economy/frozen-raw-cat-food-recalled-17-states-dc-salmonella-risk)
+  - [RAWR Chicken Eats frozen cat food recalled for Salmonella - Food Poisoning Bulletin(2026年12月24日)](https://foodpoisoningbulletin.com/2026/rawr-chicken-eats-frozen-cat-food-recalled-for-salmonella/)
+- 要検証:本セッションのネットワーク制限によりFDA公式回収ページの個別URLに直接アクセスできておらず(上記は回収一覧トップページで代用)、業界メディア経由の整理にとどまる。回収の最終的な完了状況、原因となった汚染経路の特定は未確認。

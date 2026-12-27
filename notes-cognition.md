@@ -513,3 +513,42 @@
   - [Drugmakers rush to enter pet healthcare market - Korea Biomedical Review](https://www.koreabiomed.com/news/articleView.html?idxno=11262)
   - [GNT Pharma's GedaCure Approved for the Treatment of Dogs With Cognitive Dysfunction Syndrome(企業発表) - GNT Pharma公式サイト](https://www.gnt-animal-health.com/en/board/news/board_view.php?page=1&num=74)
 - 要検証:本セッションのネットワーク制限によりGNT Pharma公式サイト・BioSpace記事本文への直接アクセスができておらず、検索結果のスニペット経由の整理にとどまる。承認の正確な日付・適応症の詳細(クリスデサラジンの作用機序)、韓国国内での市販後安全性データ、国際展開の具体的な進捗は今回未確認。
+
+---
+
+## 2026-12-27 追記:高齢犬の夜間の睡眠障害パターンを飼い主報告から分析した新しい研究 ― 深夜2〜5時に最も不穏になるケースが半数超
+
+- **The Veterinary Journal**誌(2026年10月号、オンライン先行公開は2026年8月9日)に、8歳以上の犬205頭の飼い主を対象としたオンライン調査にもとづく研究「Sleep–wake disturbance in canine cognitive dysfunction: Guardian-reported patterns and a practical screening tool」が掲載されたことが確認できた。認知機能不全(CCD)の重症度を飼い主向け評価尺度「CADES」で正常〜重度に分類したうえで、睡眠の質・感覚機能の変化との関連を調べたもの。
+- 一般的には、寝つきの悪さ・途中で起きてしまうこと・夜間の排尿の増加が、CCDの重症度が高い犬ほど多く報告されたとされ、調査対象の半数超で、夜間の午前2時〜5時ごろに最も落ち着きがなくなるという時間帯の傾向が示されたという。また、物にぶつかる・音への反応が鈍くなるといった視覚・聴覚の変化も、重度のCCD群でより多く報告されたとされる。
+- 著者らは、こうした「睡眠の質・不穏になる時間帯・感覚の変化」について、診察時によりピンポイントで質問することが、認知機能の変化を早期に把握する助けになりうると論じているという。
+- 読み方の注意:本研究は飼い主アンケートにもとづくものであり、脳波などの客観的な睡眠測定ではない。提案されている「実用的なスクリーニングの視点」も、確立された診断ツールとして検証されたものではない段階とみられる。「うちの子も当てはまる」と不安になるより、夜間の様子の変化を記録して獣医師に伝える材料にする、という受け止め方が適切と考えられる。
+- →記事ネタ:「シニア犬が夜中(とくに深夜2〜5時台)にそわそわ動き回る・鳴くのには、認知機能の変化が関わっていることがある」という切り口で、本ノート既出のCCDS診断ガイドライン(DISHAAの7領域、睡眠障害もその一つ)と接続し、「夜鳴き記録シート」的な実践記事に展開できる。
+- 出典:
+  - [Sleep–wake disturbance in canine cognitive dysfunction: Guardian-reported patterns and a practical screening tool - ScienceDirect/The Veterinary Journal](https://www.sciencedirect.com/science/article/pii/S109002332600273X)
+  - [同論文 - PubMed(PMID: 42571817)](https://pubmed.ncbi.nlm.nih.gov/42571817/)
+  - [Neurology Evidence Update Newsletter, September 2026 - VetLit](https://vetlit.org/evidence_update_news/neurology-evidence-update-newsletter-september-2026-2/)
+- 要検証:本セッションのネットワーク制限によりScienceDirect本文・PubMedアブストラクトへの直接アクセス(WebFetch)ができておらず、検索結果の要約(VetLit等の二次紹介)経由の整理にとどまる。CADESによる重症度分類の内訳人数、統計的有意性の詳細、著者の所属機関は未確認。
+
+## 2026-12-27 追記:高齢犬の「前脚の歩幅」が認知機能低下の指標になりうるという新研究(ノースカロライナ州立大学)
+
+- ノースカロライナ州立大学(NC State)の研究チームが、高齢犬88頭(平均年齢約12歳)を対象に、歩行時の前脚(胸肢)の歩幅と、飼い主評価による認知機能低下との関連を調べた研究を発表し、2026年6月24日付でFrontiers in Veterinary Science誌に掲載されたことが確認できた(論文名は「Thoracic limb stride length is associated with cognitive impairment in aging dogs」とされる)。筆頭著者はShaghayegh Rafatpanah Baigi氏、責任著者はNatasha Olby氏と紹介されている。
+- 一般的には、体高で調整したうえで、飼い主報告による認知機能低下(CADESスコア)が大きいほど、前脚の歩幅が短くなる傾向が示されたとされ、ある報道では「CADESスコアが10ポイント上がるごとに、前脚の歩幅がおよそ1.2%短くなる」という数値が紹介されている。一方、後脚(骨盤肢)の歩幅には同様の関連は見られなかったという。この関連は、年齢や飼い主が報告した痛みの有無で調整しても保たれたとされる。
+- 読み方の注意:歩幅の変化は関節炎など運動器の問題でも起こりうるため、この指標単独で認知症の診断はできない、と報道でも繰り返し注意されている。あくまで「飼い主が気づきにくい歩き方のわずかな変化が、認知機能の変化のサインの一つになりうる」という研究段階の知見として扱うべき。
+- →記事ネタ:「物忘れや夜鳴きだけでなく、歩き方の微妙な変化も認知機能のサインかもしれない」という切り口。本ノート既出の「匂いを嗅ぎ分けるテスト」(2026-12-13追記のNNI-362パイロット試験)と並べて、「飼い主が自宅で気づける変化のバリエーション」として紹介できる。
+- 出典:
+  - [Study Finds Stride Length is Marker for Cognitive Decline in Dogs - AlphaGalileo](https://www.alphagalileo.org/en-gb/Item-Display/ItemId/274669)
+  - [Dog Dementia Gait / Stride Length - Neuroscience News](https://neurosciencenews.com/dog-dementia-gait-stride-length-30955/)
+  - [Stride length tied to cognitive decline in dogs - Futurity](https://www.futurity.org/?p=3339392)
+- 要検証:本セッションのネットワーク制限によりNC State公式発表(news.ncsu.edu)・Frontiers本文・Futurity記事本文への直接アクセスができておらず、検索結果の紹介記事経由の整理にとどまる。統計的有意性の詳細な数値、対象犬種の内訳、査読プロセスの詳細は未確認。
+
+## 2026-12-27 追記:MRIが犬の認知機能不全(CCD)の診断マーカーになりうるかを整理した総説論文(Veterinary Sciences, 2026年12月)
+
+- MDPI「Veterinary Sciences」誌に、2026年12月14日付で「MRIを犬のCCDの診断マーカーとして用いる可能性」をまとめた総説論文が掲載されたことが確認できた。
+- 一般的には、MRIで確認できる変化として、脳の萎縮、海馬の萎縮、脳室の拡大、大脳溝の拡大、側頭葉の病変、視床間橋(interthalamic adhesion)の進行性の菲薄化などが挙げられており、これらがCCDの早期・進行期いずれの段階でも診断の助けになりうる、と総説では論じられているという。あわせて、現時点でMRIはCCDの診断・経過観察を支える高度画像検査の一つとされる一方、実際の臨床現場での日常的な診断・経過観察にはあまり使われていない、という指摘も紹介されている。
+- 関連研究として、拡散テンソル画像(DTI)という、より細かい脳の白質の構造を見る手法の研究(BMC Veterinary Research, 2025年)や、造影MRIで血液脳関門の状態を調べた小規模な後ろ向き研究(Frontiers in Veterinary Science, 2025年)も紹介されており、後者では「CCD群と対照群の平均スコアに有意差はなかったが、CCD群の一部に血液脳関門の破綻が見られた」とされている。
+- 読み方の注意:MRIは費用・麻酔のリスクを伴う検査であり、一般的な健康診断の一部として気軽に受けられるものではない。総説段階の知見であり、「MRIを撮れば認知症が分かる」と単純化しない。あくまで研究・専門病院レベルでの位置づけにとどめるべきと考えられる。
+- →記事ネタ:「血液検査や問診だけでなく、画像検査の分野でも認知機能不全の研究が進んでいる」という形で、既出の血清NfL研究(2026-10-04追記)と並べ、「診断技術は複数の方向から研究が進んでいる」という整理記事に使える。
+- 出典:
+  - [Magnetic Resonance Imaging as a Diagnostic Marker of CCD: A Review - Veterinary Sciences(MDPI, 2026年12月14日, DOI: 10.3390/vetsci13121381)](https://mdpi-res.com/d_attachment/vetsci/vetsci-13-01381/article_deploy/vetsci-13-01381.pdf?version=1797259696)
+  - [同内容のプレプリント版 - Preprints.org](https://www.preprints.org/manuscript/202607.1962/v1)
+- 要検証:本セッションのネットワーク制限によりMDPI本文PDF・Preprints.org本文への直接アクセスができておらず、検索結果のスニペット経由の整理にとどまる。著者所属、症例数、既存の脳萎縮研究(2020年の海馬体積研究等)との関係の詳細は未確認。猫の認知機能不全・夜鳴きについては、今回のリサーチ範囲では2026年の新しい査読研究が見当たらなかった(最新の学術研究は2020年の飼い主調査が中心とみられる、未確認)。

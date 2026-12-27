@@ -517,3 +517,45 @@
   - [Adequan injections for dogs and horses recalled nationwide after glass fibers detected - dvm360](https://www.dvm360.com/view/adequan-injections-for-dogs-and-horses-recalled-nationwide-after-glass-fibers-detected)
 - 要検証:日本国内でのアデクアン(または類似のPSGAG製剤)の流通・該当ロットの有無は今回確認できておらず未確認。回収の最終的な完了状況(回収率等)も今回未確認。
 - →記事ネタ:「新薬の話題が多い変形性関節症治療だが、昔からある注射薬にも品質管理のニュースがあった」という切り口で、抗NGF抗体(Librela/Portela等)とアデクアンを並べ、「関節ケアの選択肢は複数あり、どれも市販後の品質・安全性情報を継続的にチェックする対象である」という落ち着いたリテラシー記事にできる。
+
+---
+
+## 2026-12-27 追記:動物用調剤薬の品質問題による大規模自主回収、猫の肥大型心筋症の新薬の動向、犬の変形性関節症での在宅ウェアラブルセンサー研究
+
+### 1. 米Wedgewood Pharmacy社、調剤薬(コンパウンド薬)の品質(力価)問題で全米規模の自主回収
+
+- 米国の大手動物用調剤薬局「Wedgewood Pharmacy」が、**2026年10月21日、一部の分析(検査)工程の信頼性に課題があったとして、自社で製造した動物用コンパウンド薬(調剤薬)の自主回収を発表した**ことが確認できた。対象は犬・猫に加え、馬・エキゾチックアニマル・動物園動物・野生動物・水生動物向けの製品(食用動物向けは対象外)で、**2026年2月18日〜10月6日に全米の動物病院・薬局等へ出荷され、まだ有効期限内の製品**が対象とされる。業界メディアの集計では対象となる製品リスト(品目単位)はおよそ4,000件に上ると報じられている(ロット単位の数ではない点に注意)。
+- 理由として、**薬の有効成分の濃度(力価)が本来より低い、または高い可能性がある**ことが挙げられている。力価が低ければ「効いていないのに治療が続けられてしまう」リスク、高ければ「過量投与・中毒」のリスクにつながるとされ、同社にはこれまでに98件の苦情(うち7件は重篤なもの)が寄せられているという。
+- シニアのペットケアという観点での意味合い:動物用の調剤薬(コンパウンド薬)は、市販の錠剤をそのまま飲めない猫や小型犬のために、液剤・ペースト・風味付けなどの形で個別に調製される薬であり、高齢の犬猫でよく使われる**心臓薬(ピモベンダン等)・慢性腎臓病に伴う血圧やカリウムの薬・疼痛管理薬・甲状腺の薬**などが対象に含まれている可能性があると考えられる。特定の疾患の薬というより「調剤薬という仕組み全体の品質管理」に関するニュースである点に注意。
+- 読み方の注意:どの製品・ロットが対象かは個別の確認が必要で、今回のリサーチでは具体的な薬品名・ロット番号のリストまでは確認できていない(未確認)。日本国内では米国のような動物用コンパウンド薬局の普及度・制度が異なり、このニュースが直接影響する飼い主は限定的とみられるが、「調剤薬にも品質管理の課題がありうる」という一般的な理解として記録する。
+- →記事ネタ:「シニアの心臓病・腎臓病の薬、錠剤が苦手な子のための“調剤薬”って何?」という基礎解説と組み合わせ、「どんな薬にも品質管理のニュースがある。かかりつけ医と相談しながら、処方薬の変化(効き方がいつもと違う等)に気づいたら相談する習慣」という落ち着いたリテラシー記事にできる。特定の薬局・ブランドへの不安を過度に煽らない。
+- 出典:
+  - [Wedgewood Pharmacy recalls compounded veterinary medications due to potency concerns - AAHA Trends Magazine](https://www.aaha.org/trends-magazine/publications/wedgewood-pharmacy-recalls-compounded-veterinary-medications-due-to-potency-concerns/)
+  - [Wedgewood recalls nearly 4,000 compounded veterinary products over drug potency concerns - dvm360](https://www.dvm360.com/view/wedgewood-recalls-nearly-4-000-compounded-veterinary-products-over-drug-potency-concerns)
+  - [Nationwide veterinary medication recall includes nearly 4,000 listings - FOX13 Seattle](https://www.fox13seattle.com/news/nationwide-veterinary-medication-recall-includes-nearly-4000-listings)
+- 要検証:FDA公式通知原文・Wedgewood社公式のロット単位リストへの直接アクセス(WebFetch)はネットワーク制限によりできておらず、業界メディアの紹介記事ベースの整理にとどまる。日本国内の調剤薬局事情との異同、対象製品に心臓病・腎臓病関連薬が具体的に何件含まれるかは未確認。
+
+### 2. 猫の肥大型心筋症(HCM)、初のFDA条件付き承認薬「シロリムス(Felycin-CA1)」の検証試験が2026年内に完了見込み
+
+- 猫の心疾患で最も多いとされる**肥大型心筋症(HCM)**について、**心室肥大(subclinical HCM、無症候段階)の管理を適応として、2025年3月14日に米FDAが条件付き承認した「シロリムス(製品名Felycin-CA1、別名ラパマイシン)」**という薬の動向が確認できたので、本ノート初出の猫の心疾患トピックとして追記する。経口・週1回投与の薬で、肝疾患や糖尿病のある猫には使用しないとされる。本ノート既出の犬のMMVD(僧帽弁疾患)とは異なる猫特有の心疾患への薬剤である点に注意。
+- **条件付き承認**という制度のため、本承認に進むには有効性の確定的なエビデンスが必要とされ、「HALT試験」という盲検・プラセボ対照の検証試験が進行中で、**症例登録は2026年12月31日に完了予定**と紹介されている。この試験の結果次第で本承認に進むかどうかが決まる位置づけ。
+- あわせて、標準的な治療薬の一つ「カルベジロール」について、通常投与量では十分に反応しない閉塞性HCMの猫で、増量により症状が改善した可能性を示す小規模な前向き研究が2026年5月に報告されたことも確認できた。著者ら自身が「症例数が少なく対照群もないため一般化には限界がある」と留保を付けている。
+- 読み方の注意:シロリムスは「心室肥大を管理する」薬として条件付き承認されたものであり、「HCMが治る・治せる」薬として断定的に紹介するのは不適切と考えられる。条件付き承認の薬剤情報源に製薬会社・スポンサー発のものが多い点にも留意し、公平な紹介を心がける。日本国内での承認・流通状況は今回確認できておらず**未確認**。
+- →記事ネタ:「シニア猫の心臓病、犬とはどう違う?」という基礎解説の切り口。本ノート既出の犬のMMVD・ピモベンダンの記事と対にして、「犬は僧帽弁、猫は心筋そのものが厚くなるタイプが多い」という整理をすると分かりやすい。新薬は「期待されている段階」であり、過度な期待を煽らない書き方にする。
+- 出典:
+  - [First drug shown to reverse feline HCM expected to receive FDA conditional approval - dvm360](https://www.dvm360.com/view/first-drug-shown-to-reverse-feline-hcm-expected-to-receive-fda-conditional-approval)
+  - [Cats with obstructive HCM: Can carvedilol at a higher dose improve clinical symptoms? - dvm360(2026年5月)](https://www.dvm360.com/view/cats-with-obstructive-hcm-can-carvedilol-at-a-higher-dose-improve-clinical-symptoms-)
+  - [TriviumVet's Felycin-CA1 granted conditional FDA approval for feline hypertrophic cardiomyopathy treatment - Innovation News Network](https://www.innovationnewsnetwork.com/triviumvets-felycin-ca1-granted-conditional-fda-approval-for-feline-hypertrophic-cardiomyopathy-treatment/56657/)
+- 要検証:FDA公式通知・dvm360記事本文への直接アクセスはできておらず、検索結果のスニペット経由。シロリムスの販売元表記が資料により異なる(TriviumVet/PRN Pharmacal)ため要確認。HALT試験の正式な結果発表時期、日本国内の承認状況は未確認。
+
+### 3. 犬の変形性関節症(OA)、首輪型ウェアラブルセンサーによる在宅活動量モニタリングの探索的研究
+
+- 犬の変形性関節症(OA)の経過観察手法として、飼い主の自宅で使う首輪型ウェアラブルセンサー(活動量モニタリングシステム)を使った探索的な症例研究が確認できたので追記する。OAのある犬5頭を56〜126日間追跡し、記録された9件の臨床的に重要な出来事のうち7件がOA関連の悪化で、8件で活動パターンの変化が症状悪化・治療反応・回復の時期とおおむね一致した、と報告されている。
+- 関連して、2026年11月に査読前論文(プレプリント)として、びっこ(跛行)のある犬33頭を対象に、抗NGF抗体ベジンベトマブ(Librela)とグラピプラントの比較試験の活動量データを再解析した研究も確認できた。首輪型加速度計で5日間の活動量を測り、治療前後を比較する手法で、「片脚をかばうタイプのOAで治療反応をどう検出するのが妥当か、まだ十分に定まっていない」という問題意識に基づく分析とされる。査読前であり結果の解釈には注意が必要。
+- 位置づけ:本ノート既出の抗NGF抗体(Librela/Lenivia/Portela)やアデクアン等の「治療薬」の話題に対し、これは「治療の効果をどう客観的に測るか」という評価手法側の研究という位置づけ。飼い主の「何となく元気がない」という主観的な気づきを、センサーで客観的に裏付けられる可能性がある取り組みとして紹介できる。
+- 読み方の注意:症例数が非常に少ない探索的研究、または査読前論文であり、特定の製品名を挙げての推奨は避けるべきと考えられる。市販のペット用活動量トラッカーがそのまま医療用途の精度を持つとは限らない点にも注意が必要。
+- →記事ネタ:「うちの子、最近動きが少ない気がする…その“気のせいじゃないかも”をセンサーで確かめる」という、在宅でのさりげない見守りの切り口。notes-homecare.mdの介護用品・見守りグッズの話題とも接続できる。
+- 出典:
+  - [Continuous Activity Monitoring Using a Wearable Sensor in Dogs with Osteoarthritis: An Exploratory Case Series(AGRIS収録)](https://agris.fao.org/search/en/records/68caad27f61e5b80b5e8ff95)
+  - [査読前論文(2026年11月、preprints.org)](https://www.preprints.org/manuscript/202611.1188)
+- 要検証:両論文とも原文(PMC・preprints.org)への直接アクセス(WebFetch)ができておらず、検索エンジンのスニペット経由の整理にとどまる。掲載誌・正式な発表日・症例の詳細(年齢・犬種・OAの部位)は原文での確認が望ましい。査読前論文は今後内容が変わる可能性がある点に特に注意。
